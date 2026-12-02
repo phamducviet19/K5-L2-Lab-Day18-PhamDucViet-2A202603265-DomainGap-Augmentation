@@ -1,0 +1,86 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm augmentation đơn giản (lật ngang, biến đổi sáng và tỉ lệ) để tăng đa dạng góc nhìn và kích thước.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "rain": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_v": 0.3,
+      "scale": 0.3
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 78,
+  "labels": "b9c849b111f3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 28,
+        "tp": 13,
+        "fp": 8,
+        "ap50": 41.8,
+        "recall": 46.4,
+        "precision": 61.9
+      },
+      "car": {
+        "support": 105,
+        "tp": 64,
+        "fp": 15,
+        "ap50": 69.8,
+        "recall": 61.0,
+        "precision": 81.0
+      },
+      "all": {
+        "support": 133,
+        "tp": 77,
+        "fp": 23,
+        "ap50": 55.8,
+        "recall": 57.9,
+        "precision": 77.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

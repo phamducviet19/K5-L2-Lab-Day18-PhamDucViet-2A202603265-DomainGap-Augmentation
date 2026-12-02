@@ -1,0 +1,25 @@
+{
+  "note": "Kết hợp lọc synth ban ngày, tăng lặp ảnh thật (real=3), augmentation đơn giản và nâng cao (mosaic, FDA, paste_person) với 800 bước.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3,
+    "scale": 0.3,
+    "mosaic": 0.7
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_person": 2
+  },
+  "iterations": 800,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,15 @@
+{
+  "note": "Giảm còn 100 ảnh synthetic ban ngày trời quang để gần ảnh thật hơn và tránh lấn át 30 ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

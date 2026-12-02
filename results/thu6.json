@@ -1,0 +1,88 @@
+{
+  "name": "thu6",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Tăng imgsz lên 640 để phát hiện người nhỏ tốt hơn, dùng 200 ảnh synth ban ngày + real=4, bỏ offline FDA vì thu4 ít hiệu quả, giữ aug online và mosaic với 1000 bước.",
+    "real": 4,
+    "synth": {
+      "count": 200,
+      "night": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.5,
+      "mosaic": 0.8
+    },
+    "offline": {},
+    "iterations": 1000,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 120,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 165,
+  "labels": "b9c849b111f3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 28,
+        "tp": 16,
+        "fp": 12,
+        "ap50": 52.4,
+        "recall": 57.1,
+        "precision": 57.1
+      },
+      "car": {
+        "support": 105,
+        "tp": 73,
+        "fp": 11,
+        "ap50": 80.4,
+        "recall": 69.5,
+        "precision": 86.9
+      },
+      "all": {
+        "support": 133,
+        "tp": 89,
+        "fp": 23,
+        "ap50": 66.4,
+        "recall": 66.9,
+        "precision": 79.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 95.5,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 97.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}
