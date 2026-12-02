@@ -10,7 +10,8 @@ Nơi train và thiết bị (CPU/GPU): …
 
 > Ghi số box giữ, chỉnh, thêm và xóa từ lệnh `labels`. Nêu lỗi gán nhãn và một trường hợp khó quyết định. Dẫn ít nhất hai tên ảnh.
 
-…
+test: 105 car, 28 person · so với gán sẵn: giữ nguyên 114, chỉnh 11, thêm 8, xóa 18
+train: 146 car, 16 person · so với gán sẵn: giữ nguyên 143, chỉnh 3, thêm 16, xóa 31
 
 ## 2. Baseline và domain gap
 
